@@ -1,55 +1,29 @@
-<!-- Cabecera -->
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</p>
+# Nicolás Sanchez · Backend Developer
 
-<!-- Presentación -->
-<div align="center">
-  <h1>Hola 👋, soy Nicolas Gonzalez</h1>
-  <p>Soy un apasionado desarrollador Fullstack de Santiago, Chile 🌎, especializado en React y Django. Mi enfoque va más allá del código; busco crear experiencias digitales memorables. 🚀</p>
-</div>
+Ingeniero en Informática especializado en Python/Django y APIs REST.
+Me enfoco en construir integraciones y automatizaciones que tienen
+impacto real en operaciones — no solo código que funciona,
+sino código que ahorra tiempo y elimina trabajo manual.
 
-<!-- Snake -->
-<div align="center">
-  <img src="https://github.com/1999AZZAR/1999AZZAR/blob/main/resources/img/grid-snake.svg" alt="snake" />
-</div>
+## 🛠️ Stack principal
 
-<!-- Sección: ¿Qué hago? -->
-## ¿Qué hago?
-- 👨‍💻 Desarrollo soluciones web y aplicaciones móviles intuitivas y eficientes.
-- 🎨 Diseño interfaces atractivas y centradas en la experiencia del usuario.
-- 🌐 Utilizo tecnologías punteras para crear proyectos de alta calidad y rendimiento.
+![Python](https://img.shields.io/badge/Python-1F4E79?style=flat&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-2E75B6?style=flat&logo=django&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-00758F?style=flat&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-<!-- Sección: Tech Stack -->
-## Tech Stack
+## 💼 Experiencia destacada
 
-### Frontend
-<div>
-  <img src="https://skillicons.dev/icons?i=astro" />
-  <img src="https://skillicons.dev/icons?i=react" />
-  <img src="https://skillicons.dev/icons?i=tailwindcss" />
-  <img src="https://skillicons.dev/icons?i=sass" />
-  <img src="https://skillicons.dev/icons?i=bootstrap" />
-</div>
+- **Microsystem** — Automaticé sincronización diaria entre sistemas empresariales
+  mediante APIs REST, ahorrando ~10–15 horas semanales de trabajo manual
+- **LATAM Airlines** — Desarrollé como único programador una app interna que
+  redujo la distribución de documentos de horas a segundos
+- **Freelance** — Desarrollo de sitios WordPress con plugins custom y
+  herramientas de automatización con Python + Selenium
 
-### Backend
-<div>
-  <img src="https://skillicons.dev/icons?i=django" />
-  <img src="https://skillicons.dev/icons?i=flask" />
-  <img src="https://skillicons.dev/icons?i=fastapi" />
-</div>
+## 📬 Contacto
 
-### Base de Datos
-<div>
-  <img src="https://skillicons.dev/icons?i=mysql" />
-  <img src="https://skillicons.dev/icons?i=postgresql" />
-</div>
-
-<!-- Sección: ¿Cómo puedo ayudarte? -->
-## ¿Cómo puedo ayudarte?
-- 🤝 Colaborando en proyectos Front-End y Fullstack.
-- 🛠 Brindando soluciones creativas y eficientes a desafíos técnicos.
-- 📩 Respondiendo preguntas y compartiendo conocimientos.
-- 💬 Estoy abierto a discusiones sobre tecnología y desarrollo.
-
-¡No dudes en contactarme para construir algo increíble juntos!
+- 📧 nicolassanchezberrios@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/nicolas-edar-sanchez/)
+- 📍 Santiago, Chile · Open to remote work
